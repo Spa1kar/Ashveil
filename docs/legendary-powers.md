@@ -27,7 +27,7 @@ At the forge you can take a power out of a Legendary item you no longer need. Th
 | **A Pinch of Seeds** | ring | Every 4th enemy you kill leaves a pumpkin that bursts for 240% Fire damage. | only from one named enemy or chest |
 | **A Plum in It** | amulet, ring | 20% of your critical hits go off like a stopped trumpet: 240% Holy damage within 4 m and stunned for 0.5 s, at most once every 2.5 s. | only from one named enemy or chest |
 | **A Point of It** | any weapon | In battle the crown is still coming down: every 12 s it strikes around the nearest enemy for 420% Holy damage. |  |
-| **A Small One, in Socks** | ring, belt | A small star goes round you. In a fight it strikes a nearby enemy every 2.0 s for 90% Radiant damage. |  |
+| **A Small One, in Socks** | ring, belt | A small star goes round you. In a fight it strikes a nearby enemy every 2.0 s for 90% Holy damage. |  |
 | **Antlers of the Gilded Hart** | helm | Critical hits have a 20% chance to raise golden wheat that bursts for 200% Holy damage, at most once every 1 s. | only from one named enemy or chest |
 | **Behind the Seventh Door** | ring, helm, wand | Every 7th hit opens a door: 200% Shadow damage around the target, and a 8% chance that the skill happens twice. | only from one named enemy or chest |
 | **Burning at Both Ends** | amulet, chest, ring | You deal 30% more damage. In battle it costs you 1.5% of your life every second. |  |

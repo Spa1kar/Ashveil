@@ -245,7 +245,7 @@ Two story quests for the [Veil Rifts](endgame.md). Seraphine offers them when yo
 
 ## The Long Road
 
-A short, older way through the same lands. Heroes who once began it can walk it to its end. For everybody else these quests only appear later: when you have accepted *Beyond the Veil*, Elder Maerin offers the first one. They ask for bosses that you have met already, so they are quick, and the rewards are good.
+A short, older way through the same lands, from the first version of the game. Only heroes who began it there can walk it to its end. A hero who starts with the story of today never meets these quests. They are listed here so that nothing is missing.
 
 | Quest | From | What to do and where | If you are stuck | Reward |
 |---|---|---|---|---|

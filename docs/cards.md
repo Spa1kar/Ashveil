@@ -152,7 +152,7 @@ In every land people play in their own way. The rule stands above the table. In 
 
 - **From monsters.** Many monsters carry the card with their own picture. Bosses carry theirs much more often. Elites and chests in some lands hold cards of that land.
 - **From packs.** Bram sells them for gold, a few each day. Elites drop a Threadbare Pack now and then, bosses a Tavern Pack.
-- **From people.** Beat somebody for the first time, and you get a card or a pack. Your **first win of the day** brings a Tavern Pack.
+- **From people.** Beat somebody for the first time, and you get a card or a pack. Bram signs two cards: his own and *The Last Candle*. Your **first win of the day** brings a Tavern Pack.
 - **By playing for a card.** See below.
 - **From your class.** Reach level 20 in a [class](classes.md), and you get its card.
 - **With pigment.** Every match brings some: 3 if you lose, 10 to 26 if you win, more against strong players. A win in a rated match gives 6 more.

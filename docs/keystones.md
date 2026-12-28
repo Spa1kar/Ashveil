@@ -153,7 +153,7 @@ A run in time is worth 28 points, 12.5 points for each keystone level, and up to
 
 ## What drops only here
 
-**Job sets.** The bosses of keystone runs drop pieces of these sets instead of the dungeon sets. What they do is on [Sets](sets.md).
+**Job sets.** The bosses of keystone runs drop pieces of these sets instead of the dungeon sets. The Weekly Vault can hold them, too. What they do is on [Sets](sets.md).
 
 | Job | Keystones |
 |---|---|
@@ -200,7 +200,7 @@ The door of the vault is in Emberhearth. You can also open it from the Group Fin
 | Rift tier 10 / 20 / 40 / 60 | 66 / 71 / 80 / 89 |
 | Spire floor 10 / 25 / 50 / 100 | 64 / 68 / 74 / 86 |
 
-**What is in it?** The first row gives an item from the loot of the dungeons, the second row one from the raids, the third row an ordinary item for any slot. 8% are Mythic, 42% Legendary, the rest Rare. Now and then something else lies behind it: an Eternal item from the list above, or The Knot (9%, from item level 70), which is a part of "A Well-worn Oath".
+**What is in it?** The first row gives an item from the loot of the dungeons, the second row one from the raids, the third row an ordinary item for any slot. 8% are Mythic, 42% Legendary, the rest Rare. About one item in seven of the first row is a piece of one of the [keystone sets](#what-drops-only-here) of your job. Now and then something else lies behind it: an Eternal item from the list above, or The Knot (9%, from item level 70), which is a part of "A Well-worn Oath".
 
 **Nothing useful?** Take 2 Omen Coins and 25 Ember Seals instead. With the seals you can buy the exact item you want; see [Dungeon loot](dungeons.md#loot).
 

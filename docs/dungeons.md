@@ -934,7 +934,7 @@ When you have read all four and Sister Oda is beaten, use her rope for one more 
 | Pieces worn | Bonus |
 |---|---|
 | 2 | +4.0% Critical Chance. +14 Vitality |
-| 4 | Every 7th critical hit finishes a constellation: it falls on your target for 340% Radiant damage, and you are 15% faster for 6 s. |
+| 4 | Every 7th critical hit finishes a constellation: it falls on your target for 340% Holy damage, and you are 15% faster for 6 s. |
 
 | Piece | Slot | From |
 |---|---|---|
@@ -948,7 +948,7 @@ When you have read all four and Sister Oda is beaten, use her rope for one more 
 | Item | Slot | From | What it does |
 |---|---|---|---|
 | Late Light | Amulet | The Mapmaker | Your critical hits arrive a second time: 2.5 s later the same place is struck by starlight for 55% damage. |
-| A Small One, in Socks | Ring | Ansa | A small star goes round you. In a fight it strikes a nearby enemy every 2.0 s for 90% Radiant damage. |
+| A Small One, in Socks | Ring | Ansa | A small star goes round you. In a fight it strikes a nearby enemy every 2.0 s for 90% Holy damage. |
 
 **Rare finds**
 
