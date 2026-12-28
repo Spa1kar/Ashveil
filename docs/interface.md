@@ -110,10 +110,14 @@ The picture at the top shows nearly everything at once:
 
 ## If the game runs slowly
 
-1. **Quality** one step lower (Settings → Video). High and Medium look nearly the same.
+1. **Quality** one step lower (Settings → Video). High and Medium look nearly the same. Each level sets a fitting render scale. **Ultra** adds light that bounces off walls and ground. It needs 3 to 4 GB more memory, and the game keeps that memory until you restart it.
 2. **Render scale** to 75 %. The picture is worked out smaller and sharpened again. This helps most on big screens.
-3. **Frame limit** to 60, if the fan of a laptop is loud.
-4. Close browsers and other games. Ashveil uses 5 to 7 GB of memory.
+3. **Frame limit** to 60. This saves the most power, and a laptop stays quieter.
+4. Close browsers and other games. Ashveil uses about 4 GB of memory, on Ultra 7 to 9 GB.
+
+Behind another window the game draws only 30 pictures a second, minimised 20. The fight goes on all the same.
+
+On the first start the game chooses the quality by itself: Low without a graphics card of its own, Medium with less than 11 GB of memory, otherwise High. You can change it at any time.
 
 The first visit to Emberhearth after starting the game takes a few seconds longer. That is normal.
 

@@ -12,7 +12,7 @@ An offline action RPG for Windows with a simulated MMO world: 8 jobs, 24 special
 
 **Needs:** Windows 10 or 11 (64-bit), a graphics card with Vulkan or Direct3D 12, 16 GB of memory recommended, 2.5 GB of free disk space (4 GB while installing).
 
-If it runs slowly: Esc > Settings, lower the graphics quality or the render scale.
+If it runs slowly: Esc > Settings, lower the graphics quality or the render scale. A frame limit of 60 saves the most power.
 
 Saves are in `%APPDATA%\Ashveil`. Updating or uninstalling does not touch them.
 
